@@ -9,7 +9,11 @@ const repoRoot = process.argv[2] || process.cwd();
 const outputPath =
   process.argv[3] || path.join(repoRoot, "ai-docs", "source-treemap-data.json");
 
-const allowedExtensions = new Set(["ml", "mli", "mll", "mly", "c", "h", "cmm", "s", "asm"]);
+//const allowedExtensions = new Set(["ml", "mli", "mll", "mly", "c", "h", "cmm", "s", "asm"]);
+
+//git ls-files | awk -F. '{if (NF>1) print $NF}' | sort | uniq
+
+const allowedExtensions = new Set([ "1", "acs", "adoc", "artful", "bas", "bat", "bionic", "bmp", "c", "cc", "clang-format", "cmake", "conf", "cpp", "css", "Debian", "desktop", "Dockerfile", "dtd", "editorconfig", "exe", "gif", "gitignore", "gitmodules", "gradle", "gxs/compat", "gxs/control", "gxs/copyright", "gxs/dirs", "gxs/docs", "gxs/rules", "h", "hpp", "htm", "html", "icns", "ico", "in", "install", "jar", "java", "jessie", "keep", "leg", "license", "markdown", "md", "mm", "nsh", "nsi", "peg", "peg-c", "pl", "plist", "png", "precise", "pri", "pro", "properties", "py", "qm", "qrc", "qss", "rc", "ref", "retrotor", "reuse/dep5", "sh", "spec", "squeeze_bubba3", "stretch", "svg", "text", "tmpl", "trusty_retrotor", "ts", "txt", "ubuntu_lucid", "ui", "wav", "xenial", "xenial_retrotor", "xml", "xpm", "xsl", "yakkety", "yml", "zesty" ]);
 
 const trackedFiles = execSync(`git -C ${JSON.stringify(repoRoot)} ls-files -z`, {
     encoding: "utf8",

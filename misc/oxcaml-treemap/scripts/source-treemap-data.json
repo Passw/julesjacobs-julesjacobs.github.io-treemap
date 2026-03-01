@@ -1,0 +1,2472 @@
+[
+  {
+    "path": "plugins/FeedReader/FeedReaderPlugin.h",
+    "bytes": 3099,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/gui/AddFeedDialog.h",
+    "bytes": 3420,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/gui/FeedReaderConfig.h",
+    "bytes": 2546,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/gui/FeedReaderDialog.h",
+    "bytes": 3954,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/gui/FeedReaderFeedItem.h",
+    "bytes": 2548,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/gui/FeedReaderFeedNotify.h",
+    "bytes": 2576,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/gui/FeedReaderMessageWidget.h",
+    "bytes": 4076,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/gui/FeedReaderNotify.h",
+    "bytes": 2421,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/gui/FeedReaderStringDefs.h",
+    "bytes": 2163,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/gui/FeedReaderUserNotify.h",
+    "bytes": 2353,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/gui/FeedTreeWidget.h",
+    "bytes": 2164,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/gui/PreviewFeedDialog.h",
+    "bytes": 3896,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/gui/ProxyWidget.h",
+    "bytes": 684,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/interface/rsFeedReader.h",
+    "bytes": 9465,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/services/p3FeedReader.h",
+    "bytes": 7856,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/services/p3FeedReaderThread.h",
+    "bytes": 3614,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/services/rsFeedReaderItems.h",
+    "bytes": 6294,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/util/CURLWrapper.h",
+    "bytes": 2215,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/util/HTMLWrapper.h",
+    "bytes": 1815,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/util/XMLWrapper.h",
+    "bytes": 3062,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/FeedReader/util/XPathWrapper.h",
+    "bytes": 2009,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/GitChatPGP/GitChatPGPPlugin.h",
+    "bytes": 3221,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/GitChatPGP/gui/GitChatPGP_NEMainpage.h",
+    "bytes": 5502,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/GitChatPGP/gui/GitChatPGPNotify.h",
+    "bytes": 2289,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/GitChatPGP/gui/PgpPeerInfo.h",
+    "bytes": 915,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/GitChatPGP/interface/rsGitChatPGP.h",
+    "bytes": 2246,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/GitChatPGP/services/p3GitChatPGP.h",
+    "bytes": 3470,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/GitChatPGP/services/rsGitChatPGPItems.h",
+    "bytes": 4772,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/PluginInterface.h",
+    "bytes": 1213,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/VOIP/gui/audiodevicehelper.h",
+    "bytes": 1949,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/VOIP/gui/AudioStats.h",
+    "bytes": 2797,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/VOIP/gui/AudioWizard.h",
+    "bytes": 3328,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/VOIP/gui/QVideoDevice.h",
+    "bytes": 4022,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/VOIP/gui/SpeexProcessor.h",
+    "bytes": 5508,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/VOIP/gui/VideoProcessor.h",
+    "bytes": 7044,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/VOIP/gui/VOIPChatWidgetHolder.h",
+    "bytes": 5540,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/VOIP/gui/VOIPConfigPanel.h",
+    "bytes": 3817,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/VOIP/gui/VOIPGUIHandler.h",
+    "bytes": 2484,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/VOIP/gui/VOIPNotify.h",
+    "bytes": 3349,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/VOIP/gui/VOIPToasterItem.h",
+    "bytes": 3093,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/VOIP/gui/VOIPToasterNotify.h",
+    "bytes": 5042,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/VOIP/interface/rsVOIP.h",
+    "bytes": 3938,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/VOIP/services/p3VOIP.h",
+    "bytes": 6180,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/VOIP/services/rsVOIPItems.h",
+    "bytes": 4734,
+    "extension": "h"
+  },
+  {
+    "path": "plugins/VOIP/VOIPPlugin.h",
+    "bytes": 3404,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-friendserver/src/friendserver.h",
+    "bytes": 8357,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-friendserver/src/network.h",
+    "bytes": 2191,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/cmark_export.h",
+    "bytes": 965,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/cmark_version.h",
+    "bytes": 146,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/config.h",
+    "bytes": 1393,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/control/bandwidthevent.h",
+    "bytes": 2414,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/control/eventtype.h",
+    "bytes": 2000,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/AboutDialog.h",
+    "bytes": 1854,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/AboutWidget.h",
+    "bytes": 6438,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/advsearch/advancedsearchdialog.h",
+    "bytes": 2374,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/advsearch/expressionwidget.h",
+    "bytes": 3582,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/advsearch/guiexprelement.h",
+    "bytes": 6460,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/chat/ChatDialog.h",
+    "bytes": 4018,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/chat/ChatLobbyDialog.h",
+    "bytes": 5400,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/chat/ChatLobbyUserNotify.h",
+    "bytes": 3914,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/chat/ChatStyle.h",
+    "bytes": 3454,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/chat/ChatTabWidget.h",
+    "bytes": 2586,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/chat/ChatUserNotify.h",
+    "bytes": 2748,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/chat/ChatWidget.h",
+    "bytes": 9009,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/chat/CreateLobbyDialog.h",
+    "bytes": 2325,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/chat/PopupChatDialog.h",
+    "bytes": 2930,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/chat/PopupChatWindow.h",
+    "bytes": 3386,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/chat/PopupDistantChatDialog.h",
+    "bytes": 2619,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/ChatLobbyWidget.h",
+    "bytes": 5500,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Circles/CirclesDialog.h",
+    "bytes": 2714,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Circles/CreateCircleDialog.h",
+    "bytes": 3644,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/AvatarDefs.h",
+    "bytes": 2363,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/AvatarDialog.h",
+    "bytes": 2443,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/AvatarWidget.h",
+    "bytes": 2926,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/DropLineEdit.h",
+    "bytes": 2064,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/ElidedLabel.h",
+    "bytes": 3770,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/Emoticons.h",
+    "bytes": 2198,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/FeedNotify.h",
+    "bytes": 2052,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/FilesDefs.h",
+    "bytes": 2530,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/FloatingHelpBrowser.h",
+    "bytes": 2276,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/FlowLayout.h",
+    "bytes": 10298,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/FriendList.h",
+    "bytes": 6820,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/FriendListModel.h",
+    "bytes": 10779,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/FriendSelectionDialog.h",
+    "bytes": 3591,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/FriendSelectionWidget.h",
+    "bytes": 6588,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/GroupChooser.h",
+    "bytes": 2005,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/GroupDefs.h",
+    "bytes": 1772,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/GroupFlagsWidget.h",
+    "bytes": 2462,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/GroupSelectionBox.h",
+    "bytes": 2450,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/GroupTreeWidget.h",
+    "bytes": 6402,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/HashBox.h",
+    "bytes": 2932,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/HeaderFrame.h",
+    "bytes": 1953,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/LineEditClear.h",
+    "bytes": 3097,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/MacDockIconHandler.h",
+    "bytes": 563,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/MimeTextEdit.h",
+    "bytes": 4041,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/NewFriendList.h",
+    "bytes": 7347,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/PeerDefs.h",
+    "bytes": 2506,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/PictureFlow.h",
+    "bytes": 7107,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/PopularityDefs.h",
+    "bytes": 1732,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RsBanListDefs.h",
+    "bytes": 1760,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RsBanListToolButton.h",
+    "bytes": 2210,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RsButtonOnText.h",
+    "bytes": 2764,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RsCollection.h",
+    "bytes": 4965,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RsCollectionDialog.h",
+    "bytes": 3737,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RsCollectionModel.h",
+    "bytes": 4386,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RSComboBox.h",
+    "bytes": 1798,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RSElidedItemDelegate.h",
+    "bytes": 2839,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RSFeedWidget.h",
+    "bytes": 4495,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RSGraphWidget.h",
+    "bytes": 9650,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/rshtml.h",
+    "bytes": 2349,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RSImageBlockWidget.h",
+    "bytes": 3356,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RSItemDelegate.h",
+    "bytes": 2692,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RSListWidgetItem.h",
+    "bytes": 2037,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RSPlainTextEdit.h",
+    "bytes": 1936,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RSTabWidget.h",
+    "bytes": 2143,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RSTextBrowser.h",
+    "bytes": 3857,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RSTextEdit.h",
+    "bytes": 2014,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RSTreeView.h",
+    "bytes": 2695,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RSTreeWidget.h",
+    "bytes": 3623,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RSTreeWidgetItem.h",
+    "bytes": 4136,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/RsUrlHandler.h",
+    "bytes": 1791,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/rwindow.h",
+    "bytes": 3207,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/StatusDefs.h",
+    "bytes": 2316,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/SubscribeToolButton.h",
+    "bytes": 2144,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/TagDefs.h",
+    "bytes": 1776,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/ToasterNotify.h",
+    "bytes": 2344,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/UIStateHelper.h",
+    "bytes": 4350,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/UserNotify.h",
+    "bytes": 3197,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/common/vmessagebox.h",
+    "bytes": 4548,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/connect/ConfCertDialog.h",
+    "bytes": 3609,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/connect/ConnectFriendWizard.h",
+    "bytes": 4977,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/connect/ConnectProgressDialog.h",
+    "bytes": 3254,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/connect/FriendRecommendDialog.h",
+    "bytes": 1902,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/connect/PGPKeyDialog.h",
+    "bytes": 3284,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/elastic/arrow.h",
+    "bytes": 2303,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/elastic/edge.h",
+    "bytes": 2356,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/elastic/elnode.h",
+    "bytes": 3980,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/elastic/fft.h",
+    "bytes": 22209,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/elastic/graphwidget.h",
+    "bytes": 3567,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/AttachFileItem.h",
+    "bytes": 3197,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/BoardsCommentsItem.h",
+    "bytes": 4410,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/BoardsPostItem.h",
+    "bytes": 4011,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/ChannelsCommentsItem.h",
+    "bytes": 4449,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/ChatMsgItem.h",
+    "bytes": 2541,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/FeedHolder.h",
+    "bytes": 2235,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/FeedItem.h",
+    "bytes": 5904,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/GxsChannelGroupItem.h",
+    "bytes": 2972,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/GxsChannelPostItem.h",
+    "bytes": 4847,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/GxsCircleItem.h",
+    "bytes": 2448,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/GxsFeedItem.h",
+    "bytes": 2900,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/GxsForumGroupItem.h",
+    "bytes": 3257,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/GxsForumMsgItem.h",
+    "bytes": 3446,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/GxsGroupFeedItem.h",
+    "bytes": 3048,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/MsgItem.h",
+    "bytes": 2608,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/NewsFeedUserNotify.h",
+    "bytes": 2182,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/PeerItem.h",
+    "bytes": 2633,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/PostedGroupItem.h",
+    "bytes": 2711,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/SecurityIpItem.h",
+    "bytes": 2751,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/SecurityItem.h",
+    "bytes": 2872,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/SubFileItem.h",
+    "bytes": 3965,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/WireNotifyGroupItem.h",
+    "bytes": 2869,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/feeds/WireNotifyPostItem.h",
+    "bytes": 3564,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/FileTransfer/BannedFilesDialog.h",
+    "bytes": 2109,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/FileTransfer/DetailsDialog.h",
+    "bytes": 2320,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/FileTransfer/DLListDelegate.h",
+    "bytes": 2937,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/FileTransfer/FileTransferInfoWidget.h",
+    "bytes": 2617,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/FileTransfer/SearchDialog.h",
+    "bytes": 7259,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/FileTransfer/SharedFilesDialog.h",
+    "bytes": 6725,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/FileTransfer/TransfersDialog.h",
+    "bytes": 10621,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/FileTransfer/TransferUserNotify.h",
+    "bytes": 2220,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/FileTransfer/ULListDelegate.h",
+    "bytes": 2392,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/FileTransfer/xprogressbar.h",
+    "bytes": 3209,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/FriendsDialog.h",
+    "bytes": 3596,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/FriendServerControl.h",
+    "bytes": 2708,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/GenCertDialog.h",
+    "bytes": 2414,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/GetStartedDialog.h",
+    "bytes": 2970,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/groups/CreateGroup.h",
+    "bytes": 2040,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsCircleChooser.h",
+    "bytes": 1962,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsCircleLabel.h",
+    "bytes": 1973,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsCommentContainer.h",
+    "bytes": 2980,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsCommentDialog.h",
+    "bytes": 2810,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsCommentTreeWidget.h",
+    "bytes": 4266,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsCreateCommentDialog.h",
+    "bytes": 2457,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsFeedWidget.h",
+    "bytes": 2251,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsGroupDialog.h",
+    "bytes": 10623,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsGroupFrameDialog.h",
+    "bytes": 8921,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsGroupShareKey.h",
+    "bytes": 2325,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsIdChooser.h",
+    "bytes": 3581,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsIdDetails.h",
+    "bytes": 8481,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsIdLabel.h",
+    "bytes": 1930,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsIdTreeWidgetItem.h",
+    "bytes": 5493,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsMessageFramePostWidget.h",
+    "bytes": 4564,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsMessageFrameWidget.h",
+    "bytes": 3008,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsStatisticsProvider.h",
+    "bytes": 1911,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/GxsUserNotify.h",
+    "bytes": 2421,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/RsGxsUpdateBroadcastBase.h",
+    "bytes": 3574,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/RsGxsUpdateBroadcastPage.h",
+    "bytes": 3163,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/RsGxsUpdateBroadcastWidget.h",
+    "bytes": 3142,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxs/WikiGroupDialog.h",
+    "bytes": 2335,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxschannels/CreateGxsChannelMsg.h",
+    "bytes": 3814,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxschannels/GxsChannelDialog.h",
+    "bytes": 4831,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxschannels/GxsChannelFilesStatusWidget.h",
+    "bytes": 2703,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxschannels/GxsChannelGroupDialog.h",
+    "bytes": 2384,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxschannels/GxsChannelPostFilesModel.h",
+    "bytes": 7324,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxschannels/GxsChannelPostsModel.h",
+    "bytes": 10921,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxschannels/GxsChannelPostsWidgetWithModel.h",
+    "bytes": 7915,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxschannels/GxsChannelPostThumbnail.h",
+    "bytes": 5769,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxschannels/GxsChannelUserNotify.h",
+    "bytes": 2105,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxsforums/CreateGxsForumMsg.h",
+    "bytes": 3198,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxsforums/GxsForumGroupDialog.h",
+    "bytes": 2315,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxsforums/GxsForumModel.h",
+    "bytes": 9115,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxsforums/GxsForumsDialog.h",
+    "bytes": 3470,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxsforums/GxsForumThreadWidget.h",
+    "bytes": 9146,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/gxsforums/GxsForumUserNotify.h",
+    "bytes": 2092,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/help/browser/helpbrowser.h",
+    "bytes": 4756,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/help/browser/helptextbrowser.h",
+    "bytes": 2389,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/HelpDialog.h",
+    "bytes": 1927,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/HomePage.h",
+    "bytes": 2927,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Identity/IdDetailsDialog.h",
+    "bytes": 2255,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Identity/IdDialog.h",
+    "bytes": 6799,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Identity/IdEditDialog.h",
+    "bytes": 2913,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Identity/IdentityListModel.h",
+    "bytes": 10213,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/im_history/ImHistoryBrowser.h",
+    "bytes": 3726,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/im_history/IMHistoryItemDelegate.h",
+    "bytes": 1991,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/im_history/IMHistoryItemPainter.h",
+    "bytes": 2076,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/images/retroshare_win.rc.h",
+    "bytes": 1590,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/linetypes.h",
+    "bytes": 1686,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/LogoBar.h",
+    "bytes": 2057,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/mainpagestack.h",
+    "bytes": 2601,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/MainWindow.h",
+    "bytes": 12231,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/MessengerWindow.h",
+    "bytes": 2674,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/msgs/MessageComposer.h",
+    "bytes": 8980,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/msgs/MessageInterface.h",
+    "bytes": 1854,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/msgs/MessageModel.h",
+    "bytes": 8257,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/msgs/MessagesDialog.h",
+    "bytes": 5794,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/msgs/MessageUserNotify.h",
+    "bytes": 2369,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/msgs/MessageWidget.h",
+    "bytes": 3495,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/msgs/MessageWindow.h",
+    "bytes": 2364,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/msgs/TagsMenu.h",
+    "bytes": 2162,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/msgs/textformat.h",
+    "bytes": 2595,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/NetworkDialog.h",
+    "bytes": 5050,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/NetworkDialog/pgpid_item_model.h",
+    "bytes": 3538,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/NetworkDialog/pgpid_item_proxy.h",
+    "bytes": 2142,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/NetworkView.h",
+    "bytes": 2460,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/NewsFeed.h",
+    "bytes": 5002,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/People/CircleItem.h",
+    "bytes": 1256,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/People/CircleWidget.h",
+    "bytes": 2862,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/People/GroupListView.h",
+    "bytes": 2000,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/People/IdentityItem.h",
+    "bytes": 1089,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/People/IdentityWidget.h",
+    "bytes": 3311,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/People/PeopleDialog.h",
+    "bytes": 4322,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/PhotoShare/AlbumDialog.h",
+    "bytes": 2921,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/PhotoShare/AlbumExtra.h",
+    "bytes": 2184,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/PhotoShare/AlbumGroupDialog.h",
+    "bytes": 2437,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/PhotoShare/AlbumItem.h",
+    "bytes": 2289,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/PhotoShare/PhotoDialog.h",
+    "bytes": 2289,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/PhotoShare/PhotoDrop.h",
+    "bytes": 3139,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/PhotoShare/PhotoItem.h",
+    "bytes": 2840,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/PhotoShare/PhotoShare.h",
+    "bytes": 4248,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/PhotoShare/PhotoShareItemHolder.h",
+    "bytes": 2008,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/PhotoShare/PhotoSlideShow.h",
+    "bytes": 2583,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/PluginManager.h",
+    "bytes": 5523,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/PluginManagerWidget.h",
+    "bytes": 3725,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/plugins/PluginInterface.h",
+    "bytes": 2754,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/PluginsPage.h",
+    "bytes": 3265,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Posted/BoardPostDisplayWidget.h",
+    "bytes": 6128,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Posted/BoardPostImageHelper.h",
+    "bytes": 2767,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Posted/PhotoView.h",
+    "bytes": 2445,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Posted/PostedCardView.h",
+    "bytes": 2659,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Posted/PostedCreatePostDialog.h",
+    "bytes": 2830,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Posted/PostedDialog.h",
+    "bytes": 3753,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Posted/PostedGroupDialog.h",
+    "bytes": 2348,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Posted/PostedItem.h",
+    "bytes": 4461,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Posted/PostedListWidget.h",
+    "bytes": 4877,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Posted/PostedListWidgetWithModel.h",
+    "bytes": 6934,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Posted/PostedPostsModel.h",
+    "bytes": 10587,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/Posted/PostedUserNotify.h",
+    "bytes": 2201,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/profile/ProfileManager.h",
+    "bytes": 2206,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/profile/ProfileWidget.h",
+    "bytes": 2043,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/profile/StatusMessage.h",
+    "bytes": 1925,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/QuickStartWizard.h",
+    "bytes": 3211,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/RemoteDirModel.h",
+    "bytes": 10235,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/RetroShareLink.h",
+    "bytes": 10805,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/RsGUIEventManager.h",
+    "bytes": 4766,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/RSHumanReadableDelegate.h",
+    "bytes": 4770,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/SearchTreeWidget.h",
+    "bytes": 2379,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/ServicePermissionDialog.h",
+    "bytes": 2299,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/AboutPage.h",
+    "bytes": 2241,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/AddFileAssociationDialog.h",
+    "bytes": 3100,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/AppearancePage.h",
+    "bytes": 3497,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/ChannelPage.h",
+    "bytes": 2485,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/ChatPage.h",
+    "bytes": 4093,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/CryptoPage.h",
+    "bytes": 2623,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/FileAssociationsPage.h",
+    "bytes": 3341,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/ForumPage.h",
+    "bytes": 2380,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/GeneralPage.h",
+    "bytes": 2733,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/GroupFrameSettingsWidget.h",
+    "bytes": 2283,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/JsonApiPage.h",
+    "bytes": 2837,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/MessagePage.h",
+    "bytes": 3044,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/NewTag.h",
+    "bytes": 2260,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/NotifyPage.h",
+    "bytes": 4079,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/PeoplePage.h",
+    "bytes": 2477,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/PluginItem.h",
+    "bytes": 2259,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/PluginsPage.h",
+    "bytes": 2378,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/PostedPage.h",
+    "bytes": 2202,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/rsettings.h",
+    "bytes": 3621,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/rsettingswin.h",
+    "bytes": 2984,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/RsharePeerSettings.h",
+    "bytes": 3306,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/rsharesettings.h",
+    "bytes": 12884,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/RSPermissionMatrixWidget.h",
+    "bytes": 4501,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/ServerPage.h",
+    "bytes": 5345,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/ServicePermissionsPage.h",
+    "bytes": 2331,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/SoundPage.h",
+    "bytes": 2734,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/TransferPage.h",
+    "bytes": 3079,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/settings/WebuiPage.h",
+    "bytes": 3553,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/ShareManager.h",
+    "bytes": 3067,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/SoundManager.h",
+    "bytes": 3468,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/StartDialog.h",
+    "bytes": 2163,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/BandwidthGraphWindow.h",
+    "bytes": 2956,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/BandwidthStatsWidget.h",
+    "bytes": 2253,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/BwCtrlWindow.h",
+    "bytes": 3899,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/BWGraph.h",
+    "bytes": 5126,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/dhtgraph.h",
+    "bytes": 3539,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/DhtWindow.h",
+    "bytes": 2417,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/GlobalRouterStatistics.h",
+    "bytes": 3001,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/GxsIdStatistics.h",
+    "bytes": 3165,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/GxsNetTunnelsDialog.h",
+    "bytes": 2256,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/GxsTransportStatistics.h",
+    "bytes": 2888,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/Histogram.h",
+    "bytes": 1997,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/OutQueueStatistics.h",
+    "bytes": 397,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/RttStatistics.h",
+    "bytes": 2346,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/StatisticsWindow.h",
+    "bytes": 2815,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/TunnelStatisticsDialog.h",
+    "bytes": 2376,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/turtlegraph.h",
+    "bytes": 3563,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/TurtleRouterDialog.h",
+    "bytes": 4290,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statistics/TurtleRouterStatistics.h",
+    "bytes": 2841,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statusbar/dhtstatus.h",
+    "bytes": 1938,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statusbar/discstatus.h",
+    "bytes": 1786,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statusbar/hashingstatus.h",
+    "bytes": 2158,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statusbar/natstatus.h",
+    "bytes": 1881,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statusbar/OpModeStatus.h",
+    "bytes": 2721,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statusbar/peerstatus.h",
+    "bytes": 1939,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statusbar/ratesstatus.h",
+    "bytes": 1942,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statusbar/SoundStatus.h",
+    "bytes": 1806,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statusbar/SysTrayStatus.h",
+    "bytes": 1939,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statusbar/ToasterDisable.h",
+    "bytes": 1824,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/statusbar/torstatus.h",
+    "bytes": 1910,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/style/RSStyle.h",
+    "bytes": 2041,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/style/StyleDialog.h",
+    "bytes": 2194,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/TheWire/CustomFrame.h",
+    "bytes": 2029,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/TheWire/PulseAddDialog.h",
+    "bytes": 2966,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/TheWire/PulseMessage.h",
+    "bytes": 2039,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/TheWire/PulseReply.h",
+    "bytes": 2687,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/TheWire/PulseReplySeperator.h",
+    "bytes": 1817,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/TheWire/PulseTopLevel.h",
+    "bytes": 2684,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/TheWire/PulseViewGroup.h",
+    "bytes": 2050,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/TheWire/PulseViewItem.h",
+    "bytes": 4616,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/TheWire/WireDialog.h",
+    "bytes": 7033,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/TheWire/WireGroupDialog.h",
+    "bytes": 2427,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/TheWire/WireGroupExtra.h",
+    "bytes": 2169,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/TheWire/WireGroupItem.h",
+    "bytes": 2541,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/TheWire/WireUserNotify.h",
+    "bytes": 2173,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/toaster/ChatLobbyToaster.h",
+    "bytes": 2053,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/toaster/ChatToaster.h",
+    "bytes": 1954,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/toaster/DownloadToaster.h",
+    "bytes": 2029,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/toaster/FriendRequestToaster.h",
+    "bytes": 2087,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/toaster/GroupChatToaster.h",
+    "bytes": 1982,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/toaster/MessageToaster.h",
+    "bytes": 1940,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/toaster/OnlineToaster.h",
+    "bytes": 1973,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/toaster/ToasterItem.h",
+    "bytes": 2388,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/TorControl/TorControlWindow.h",
+    "bytes": 1188,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/TrustView.h",
+    "bytes": 674,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/unfinished/ApplicationWindow.h",
+    "bytes": 2720,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/unfinished/CalDialog.h",
+    "bytes": 1843,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/unfinished/ExampleDialog.h",
+    "bytes": 1862,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/unfinished/GamesDialog.h",
+    "bytes": 1979,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/unfinished/LibraryDialog.h",
+    "bytes": 1859,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/unfinished/PhotoDialog.h",
+    "bytes": 2340,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/unfinished/PhotoShow.h",
+    "bytes": 1735,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/unfinished/profile/ProfileEdit.h",
+    "bytes": 1657,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/unfinished/profile/ProfileView.h",
+    "bytes": 2034,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/unfinished/StatisticDialog.h",
+    "bytes": 2254,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/WikiPoos/WikiAddDialog.h",
+    "bytes": 1855,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/WikiPoos/WikiDialog.h",
+    "bytes": 4196,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/gui/WikiPoos/WikiEditDialog.h",
+    "bytes": 3584,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/idle/idle.h",
+    "bytes": 2265,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/lang/languagesupport.h",
+    "bytes": 3243,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/retroshare-gui/configpage.h",
+    "bytes": 2786,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/retroshare-gui/mainpage.h",
+    "bytes": 3084,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/retroshare-gui/RsAutoUpdatePage.h",
+    "bytes": 2958,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/rshare.h",
+    "bytes": 8108,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/TorControl/TorControlWindow.h",
+    "bytes": 1371,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/Unused/SFListDelegate.h",
+    "bytes": 1616,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/AspectRatioPixmapLabel.h",
+    "bytes": 2419,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/ClickableLabel.h",
+    "bytes": 2245,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/DateTime.h",
+    "bytes": 3046,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/dllexport.h",
+    "bytes": 2966,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/EventFilter.h",
+    "bytes": 3020,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/FontSizeHandler.h",
+    "bytes": 2907,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/framecatcher.h",
+    "bytes": 3432,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/global.h",
+    "bytes": 4817,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/HandleRichText.h",
+    "bytes": 5467,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/imageutil.h",
+    "bytes": 3128,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/log.h",
+    "bytes": 7113,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/misc.h",
+    "bytes": 8933,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/MouseEventFilter.h",
+    "bytes": 3220,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/NonCopyable.h",
+    "bytes": 2172,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/ObjectPainter.h",
+    "bytes": 1793,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/PixmapMerging.h",
+    "bytes": 2327,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/printpreview.h",
+    "bytes": 3046,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/qtthreadsutils.h",
+    "bytes": 4362,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/retroshareWin32.h",
+    "bytes": 2300,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/RetroStyleLabel.h",
+    "bytes": 3362,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/RichTextEdit.h",
+    "bytes": 4002,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/RsAction.h",
+    "bytes": 2086,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/RsFile.h",
+    "bytes": 1721,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/RsGxsUpdateBroadcast.h",
+    "bytes": 2675,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/RsNetUtil.h",
+    "bytes": 2063,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/RsProtectedTimer.h",
+    "bytes": 1921,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/rsqtutildll.h",
+    "bytes": 1802,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/RsQtVersion.h",
+    "bytes": 3658,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/RsSyntaxHighlighter.h",
+    "bytes": 2284,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/RsUserdata.h",
+    "bytes": 1679,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/rsutildll.h",
+    "bytes": 1787,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/stringutil.h",
+    "bytes": 4376,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/TokenQueue.h",
+    "bytes": 4086,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/Widget.h",
+    "bytes": 2270,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-gui/src/util/WidgetBackgroundImage.h",
+    "bytes": 2362,
+    "extension": "h"
+  },
+  {
+    "path": "retroshare-service/src/retroshare-service_win.rc.h",
+    "bytes": 1568,
+    "extension": "h"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/glib.h",
+    "bytes": 253,
+    "extension": "h"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/GLibFacade.c",
+    "bytes": 5678,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/GLibFacade.h",
+    "bytes": 1708,
+    "extension": "h"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/markdown_lib.c",
+    "bytes": 7106,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/markdown_lib.h",
+    "bytes": 627,
+    "extension": "h"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/markdown_output.c",
+    "bytes": 37703,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/markdown_parser.c",
+    "bytes": 339522,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/markdown_peg.h",
+    "bytes": 1896,
+    "extension": "h"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/markdown.c",
+    "bytes": 6500,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/odf.c",
+    "bytes": 10946,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/odf.h",
+    "bytes": 169,
+    "extension": "h"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/parsing_functions.c",
+    "bytes": 2858,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/parsing_functions.h",
+    "bytes": 598,
+    "extension": "h"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/peg-0.1.9/compile.c",
+    "bytes": 17940,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/peg-0.1.9/examples/accept.c",
+    "bytes": 114,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/peg-0.1.9/examples/dc.c",
+    "bytes": 234,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/peg-0.1.9/examples/dcv.c",
+    "bytes": 301,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/peg-0.1.9/examples/left.c",
+    "bytes": 285,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/peg-0.1.9/examples/localctx.c",
+    "bytes": 172,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/peg-0.1.9/examples/rule.c",
+    "bytes": 112,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/peg-0.1.9/examples/test.c",
+    "bytes": 90,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/peg-0.1.9/leg.c",
+    "bytes": 44870,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/peg-0.1.9/peg.c",
+    "bytes": 3941,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/peg-0.1.9/tree.c",
+    "bytes": 7891,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/peg-0.1.9/tree.h",
+    "bytes": 3964,
+    "extension": "h"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/peg-0.1.9/version.h",
+    "bytes": 60,
+    "extension": "h"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/utility_functions.c",
+    "bytes": 6348,
+    "extension": "c"
+  },
+  {
+    "path": "supportlibs/pegmarkdown/utility_functions.h",
+    "bytes": 2743,
+    "extension": "h"
+  },
+  {
+    "path": "tests/librssimulator/peer/FakeLinkMgr.h",
+    "bytes": 3273,
+    "extension": "h"
+  },
+  {
+    "path": "tests/librssimulator/peer/FakeNetMgr.h",
+    "bytes": 1947,
+    "extension": "h"
+  },
+  {
+    "path": "tests/librssimulator/peer/FakeNxsNetMgr.h",
+    "bytes": 642,
+    "extension": "h"
+  },
+  {
+    "path": "tests/librssimulator/peer/FakePeerMgr.h",
+    "bytes": 2368,
+    "extension": "h"
+  },
+  {
+    "path": "tests/librssimulator/peer/FakePublisher.h",
+    "bytes": 2245,
+    "extension": "h"
+  },
+  {
+    "path": "tests/librssimulator/peer/FakeServiceControl.h",
+    "bytes": 2476,
+    "extension": "h"
+  },
+  {
+    "path": "tests/librssimulator/peer/PeerNode.h",
+    "bytes": 3102,
+    "extension": "h"
+  },
+  {
+    "path": "tests/librssimulator/testing/IsolatedServiceTester.h",
+    "bytes": 2330,
+    "extension": "h"
+  },
+  {
+    "path": "tests/librssimulator/testing/SetFilter.h",
+    "bytes": 3134,
+    "extension": "h"
+  },
+  {
+    "path": "tests/librssimulator/testing/SetPacket.h",
+    "bytes": 2164,
+    "extension": "h"
+  },
+  {
+    "path": "tests/librssimulator/testing/SetServiceTester.h",
+    "bytes": 3458,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/common/data_support.h",
+    "bytes": 3156,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/data_service/rsdataservice_test.h",
+    "bytes": 2196,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/gen_exchange/genexchangetester.h",
+    "bytes": 10043,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/gen_exchange/genexchangetestservice.h",
+    "bytes": 5421,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/gen_exchange/gxsmsgrelatedtest.h",
+    "bytes": 529,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/gen_exchange/gxspublishgrouptest.h",
+    "bytes": 2105,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/gen_exchange/gxspublishmsgtest.h",
+    "bytes": 2150,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/gen_exchange/gxsteststats.h",
+    "bytes": 1938,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/gen_exchange/rsdummyservices.h",
+    "bytes": 6429,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/nxs_test/nxsdummyservices.h",
+    "bytes": 6313,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/nxs_test/nxsgrpsync_test.h",
+    "bytes": 2613,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/nxs_test/nxsgrpsyncdelayed.h",
+    "bytes": 1829,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/nxs_test/nxsgrptestscenario.h",
+    "bytes": 2256,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/nxs_test/nxsmsgsync_test.h",
+    "bytes": 2585,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/nxs_test/nxsmsgtestscenario.h",
+    "bytes": 2300,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/nxs_test/nxstesthub.h",
+    "bytes": 4683,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/gxs/nxs_test/nxstestscenario.h",
+    "bytes": 1152,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/serialiser/rstlvutil.h",
+    "bytes": 2149,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/serialiser/support.h",
+    "bytes": 7952,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/services/gxs/FakePgpAuxUtils.h",
+    "bytes": 2331,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/services/gxs/GxsIsolatedServiceTester.h",
+    "bytes": 2239,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/services/gxs/GxsPairServiceTester.h",
+    "bytes": 2296,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/services/gxs/GxsPeerNode.h",
+    "bytes": 4075,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/services/gxs/gxstestservice.h",
+    "bytes": 3319,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/services/gxs/RsGxsNetServiceTester.h",
+    "bytes": 671,
+    "extension": "h"
+  },
+  {
+    "path": "tests/unittests/libretroshare/services/gxs/rsgxstestitems.h",
+    "bytes": 3291,
+    "extension": "h"
+  }
+]
